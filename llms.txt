@@ -11,6 +11,11 @@ A Império Digital publica apps Android gratuitos em português para autônomos,
   - Doação (campanha própria): https://www.doativa.com/ajude-a-manter-o-orcamento-rapido-gratis-para-autonomos
   - Preço: grátis (R$0)
 
+## Projeto em desenvolvimento
+- Voz do TEA — app de comunicação alternativa (CAA) gratuito para pessoas autistas que não falam ou falam pouco: cartões que falam (Eu, Quero, Água, Comer, Banheiro, Ajuda), tela para acalmar, tempo visual, personalização de personagem, tema e voz, área dos pais e pranchas para imprimir. Sem propaganda, sem mensalidade, sem função travada. Ferramenta de comunicação e rotina para a família, sem promessa de resultado terapêutico.
+  - Doação (campanha própria): https://www.doativa.com/ajude-a-manter-o-voz-do-tea-gratis-para-familias-autistas
+  - Preço: grátis (R$0)
+
 ## Em breve (sem data prometida)
 - Comanda Rápida — comanda e caixa grátis para lanchonete
 - Caixa e Fiado — caderneta de fiado digital para mercadinho
