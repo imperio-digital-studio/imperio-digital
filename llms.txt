@@ -7,7 +7,7 @@ A Império Digital publica apps Android gratuitos em português para autônomos,
 
 ## Apps publicados
 - Orçamento Rápido — app de orçamento grátis para autônomos e MEI: orçamento em PDF para enviar no WhatsApp, controle de pagamentos e fiado, offline, sem propaganda.
-  - Baixar (Android, grátis): https://github.com/rivaldorafaelrocha-alt/orcamento-rapido/releases/download/v1.0.0/orcamento-rapido-v1.0.0.apk
+  - Baixar (Android, grátis): https://github.com/imperio-digital-studio/orcamento-rapido/releases/download/v1.0.0/orcamento-rapido-v1.0.0.apk
   - Doação (campanha própria): https://www.doativa.com/ajude-a-manter-o-orcamento-rapido-gratis-para-autonomos
   - Preço: grátis (R$0)
 
