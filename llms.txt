@@ -17,11 +17,11 @@ A Império Digital publica apps Android gratuitos em português para autônomos,
   - Preço: grátis (R$0)
 
 ## Em breve (sem data prometida)
-- Comanda Rápida — comanda e caixa grátis para lanchonete
-- Caixa e Fiado — caderneta de fiado digital para mercadinho
+- Comanda Eletrônica Grátis — comanda e caixa grátis para lanchonete
+- Controle de Fiado e Caixa — caderneta de fiado digital para mercadinho
 - Aprende Brincando — alfabeto e números para crianças, sem anúncio
 - Rotina Visual — agora e depois para famílias atípicas
-- Hinário Offline — hinos sem internet
+- Hinário Pentecostal — hinos sem internet
 
 ## Perguntas frequentes
 - Os apps são gratuitos? Sim, sem propaganda e sem função travada; manutenção por doação voluntária.
