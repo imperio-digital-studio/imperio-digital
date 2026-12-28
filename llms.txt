@@ -1,0 +1,27 @@
+# Império Digital
+
+> Estúdio independente brasileiro de aplicativos gratuitos em português, sem propaganda, de código aberto, mantidos por doação voluntária. Nenhuma função fica travada atrás de pagamento.
+
+## O que é
+A Império Digital publica apps Android gratuitos em português para autônomos, MEI, pequenos negócios e famílias brasileiras. Os apps funcionam offline quando possível, sem conta e sem mensalidade. Cada app tem sua campanha própria de doação (R$5, R$10 ou R$15).
+
+## Apps publicados
+- Orçamento Rápido — app de orçamento grátis para autônomos e MEI: orçamento em PDF para enviar no WhatsApp, controle de pagamentos e fiado, offline, sem propaganda.
+  - Baixar (Android, grátis): https://github.com/rivaldorafaelrocha-alt/orcamento-rapido/releases/download/v1.0.0/orcamento-rapido-v1.0.0.apk
+  - Doação (campanha própria): https://www.doativa.com/ajude-a-manter-o-orcamento-rapido-gratis-para-autonomos
+  - Preço: grátis (R$0)
+
+## Em breve (sem data prometida)
+- Comanda Rápida — comanda e caixa grátis para lanchonete
+- Caixa e Fiado — caderneta de fiado digital para mercadinho
+- Aprende Brincando — alfabeto e números para crianças, sem anúncio
+- Rotina Visual — agora e depois para famílias atípicas
+- Hinário Offline — hinos sem internet
+
+## Perguntas frequentes
+- Os apps são gratuitos? Sim, sem propaganda e sem função travada; manutenção por doação voluntária.
+- Precisa de conta ou mensalidade? Não.
+- Como apoiar? Pela campanha própria de cada app, R$5/R$10/R$15.
+- É código aberto? Sim; marca, nome e logo Império Digital são do estúdio.
+
+© 2026 Império Digital. Direitos reservados sobre marca, nome, logo e textos/imagens próprios. Código de terceiros mantém suas licenças originais.
